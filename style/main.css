@@ -267,9 +267,8 @@ a {
 .auction-container {
   position: relative;
   width: 100%;
-  max-width: 64rem;
+  max-width: 80rem;
   height: 100%;
-
   padding-top: 8rem;
   padding-bottom: 8rem;
   margin: 0 auto;
@@ -339,7 +338,7 @@ a {
 
 .auction-grid {
   width: 100%;
-  max-width: 90rem;
+  max-width: 70rem;
   display: grid;
   grid-template-columns: repeat(1, minmax(0, 1fr));
   gap: calc(5rem);
@@ -569,13 +568,7 @@ h2 {
   }
 
   .auction-header {
-    width: 100%;
-    padding-top: 8rem;
-
     display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: center;
   }
   .auction-header > :nth-child(2) {
     font-size: 1rem;
@@ -583,10 +576,10 @@ h2 {
     max-width: 22rem;
   }
   .auction-grid {
-    width: 100%;
+    
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: calc(8rem);
-    margin-top: 10rem;
+    gap: calc(4rem);
+   
   }
   .analytics-card {
     font-size: 2.5rem;
